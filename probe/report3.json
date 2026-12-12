@@ -1,0 +1,78 @@
+{
+ "crociere_prodotto": {
+  "status": 200,
+  "len": 1310932,
+  "api": [
+   "https://media.crociere.com/images/thematique/early-booking.webp?format=webp&amp;quality=75&amp;width=320"
+  ],
+  "api_rel": [
+   "/early-booking",
+   "/images/thematique/early-booking.webp\\"
+  ],
+  "keywords": {
+   "cabina interna": 1,
+   "balcone": 21,
+   "vista mare": 6,
+   "bevande": 31,
+   "drink": 5,
+   "bambin": 54,
+   "tasse portuali": 1,
+   "quote di servizio": 4,
+   "adulti": 23
+  }
+ },
+ "costa_cerca": {
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "costa_home": {
+  "status": 200,
+  "len": 325816,
+  "api": [
+   "https://amp.akamaized.net/hosted/1.1/player.esi?apikey=costacrociere&version=9.0.23",
+   "https://www.costacrociere.it/booking/opzione.html"
+  ],
+  "api_rel": [
+   "/api/v2/costaservices/booking/Display",
+   "/api/v2/costaservices/customer/email/search",
+   "/api/v2/costaservices/customer/productsRetrieve",
+   "/api/v2/costaservices/customerCheck",
+   "/api/v2/costaservices/customerInsert",
+   "/api/v2/costaservices/jakala/push",
+   "/api/v2/costaservices/login/details",
+   "/api/v2/costaservices/logout",
+   "/api/v2/costaservices/loyalty/scoreCC",
+   "/api/v2/costaservices/loyalty/scoreExpiration",
+   "/api/v2/costaservices/transportation/flight/airport/List",
+   "/api/v2/cruise/booking/agency",
+   "/api/v2/cruise/{cruise_id}/room/select",
+   "/api/v2/search/{siteKey}?term={searchTerm}&limit={limit_result}&page={pageNo}",
+   "/content/dam/costa/costa-asset/npm/tariff/tariff_2022/Tooltip_Travel_and_Friends_00018670_2880x1047.jpg.image.1024.768.medium.jpg",
+   "/content/dam/costa/costa-asset/npm/tariff/tariff_2022/Tooltip_Travel_and_Friends_00018670_2880x1047.jpg.image.1440.523.high.jpg",
+   "/content/dam/costa/costa-asset/npm/tariff/tariff_2022/Tooltip_Travel_and_Friends_00018670_2880x1047.jpg.image.2048.1536.medium.jpg",
+   "/content/dam/costa/costa-asset/npm/tariff/tariff_2022/Tooltip_Travel_and_Friends_00018670_2880x1047.jpg.image.2880.1047.high.jpg",
+   "/content/dam/costa/costa-asset/npm/tariff/tariff_2022/Tooltip_Travel_and_Friends_00018670_2880x1047.jpg.image.375.281.low.jpg",
+   "/content/dam/costa/costa-asset/npm/tariff/tariff_2022/Tooltip_Travel_and_Friends_00018670_2880x1047.jpg.image.750.563.low.jpg",
+   "/content/dam/costa/inventory-assets/new-funnel/tariff/cards/def-post-test/Drawer_tariffa_Gi-638442780_1440x523.jpg.image.1024.768.medium.jpg",
+   "/content/dam/costa/inventory-assets/new-funnel/tariff/cards/def-post-test/Drawer_tariffa_Gi-638442780_1440x523.jpg.image.1440.523.high.jpg",
+   "/content/dam/costa/inventory-assets/new-funnel/tariff/cards/def-post-test/Drawer_tariffa_Gi-638442780_1440x523.jpg.image.2048.1536.medium.jpg",
+   "/content/dam/costa/inventory-assets/new-funnel/tariff/cards/def-post-test/Drawer_tariffa_Gi-638442780_1440x523.jpg.image.2880.1047.high.jpg",
+   "/content/dam/costa/inventory-assets/new-funnel/tariff/cards/def-post-test/Drawer_tariffa_Gi-638442780_1440x523.jpg.image.375.281.low.jpg",
+   "/content/dam/costa/inventory-assets/new-funnel/tariff/cards/def-post-test/Drawer_tariffa_Gi-638442780_1440x523.jpg.image.750.563.low.jpg",
+   "/search/costa_it_IT/handler/daysAvailability"
+  ],
+  "keywords": {
+   "cabina interna": 0,
+   "balcone": 0,
+   "vista mare": 0,
+   "bevande": 62,
+   "drink": 53,
+   "bambin": 19,
+   "tasse portuali": 4,
+   "quote di servizio": 44,
+   "adulti": 29
+  }
+ },
+ "msc_cerca": {
+  "error": "<HTTPError 401: 'Unauthorized'>"
+ }
+}
