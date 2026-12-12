@@ -34,7 +34,7 @@ def notte(r):
 
 def section_cheapest(latest):
     out = ["## Le più economiche adesso", "",
-           "Prezzo "a partire da" a persona (cabina più economica) come indicato dal sito.", ""]
+           'Prezzo "a partire da" a persona (cabina più economica) come indicato dal sito.', ""]
     for area in ("Occidentale", "Orientale"):
         rs = sorted((r for r in latest if r["area"] == area), key=notte)[:8]
         out += [f"### Mediterraneo {area.lower()}", "",
