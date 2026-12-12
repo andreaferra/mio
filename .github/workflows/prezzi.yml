@@ -23,7 +23,8 @@ jobs:
       - name: Raccogli prezzi
         run: python3 scripts/collect.py
       - name: Aggiorna report
-        run: python3 scripts/report.py
+        continue-on-error: true
+        run: python3 scripts/report.py 2> data/errore_report.txt || (cat data/errore_report.txt; exit 1)
       - name: Prova Fersina Viaggi
         continue-on-error: true
         run: |
