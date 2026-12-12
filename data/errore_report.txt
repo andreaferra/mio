@@ -1,0 +1,4 @@
+  File "/home/runner/work/mio/mio/scripts/report.py", line 37
+    "Prezzo "a partire da" a persona (cabina più economica) come indicato dal sito.", ""]
+             ^^^^^^^^^^^^
+SyntaxError: invalid syntax. Is this intended to be part of the string?
