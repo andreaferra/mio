@@ -1,0 +1,200 @@
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.ticketcrociere.it/it/co/msc-crociere#webpage",
+        "url": "https://www.ticketcrociere.it/it/co/msc-crociere",
+        "name": "MSC crociere",
+        "description": "Scopri le 6.915 crociere MSC crociere: tantissimi itinerari da vivere attraverso un\u2019esperienza unica ed emozionante. Chiedi il tuo preventivo personalizzato!",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.ticketcrociere.it/assets/images/compagnie/180/msc-crociere-zClgIkj.webp"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.ticketcrociere.it/it/co/msc-crociere#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "home",
+            "item": "https://www.ticketcrociere.it/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "compagnie",
+            "item": "https://www.ticketcrociere.it/it/compagnie"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "MSC crociere",
+            "item": "https://www.ticketcrociere.it/it/co/msc-crociere"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.ticketcrociere.it/it/co/msc-crociere#organization",
+        "name": "MSC crociere",
+        "logo": "https://www.ticketcrociere.it/assets/images/loghi_compagnie/msc-crociere-9UpKHtI.webp",
+        "description": "La storia di Msc Crociere\r\nMSC, Mediterranean Shipping Company, nasce nel 1970 con una flotta di tre navi cargo acquistate da Gianluigi Aponte, un marinaio italiano ex cassiere di banca, che decide di acquistare la sua prima nave. Si fa strada, cos\u00ec, nel mondo dello shipping fino a diventarne un leader mondiale e avendo una flotta di oltre 465 navi. \r\nIn seguito, alla fine degli anni '80 , MSC entra a far parte del mondo crocieristico con l'acquisto della nave Monterey e dopo questa si fa strada nel campo incrementando la sua flotta: fanno il loro ingresso Rhapsody e Melody, due navi nuove e finalmente nasce il gruppo MSC Crociere.   \r\nIn circa dieci anni, la flotta si ingrandisca notevolmente varando una nave nuova quasi ogni anno. Sophia Loren, il simbolo della bellezza italiana fa da madrina a MSC Lirica e MSC Opera, rispettivamente nel 2003 e 2004. A seguire, MSC Armonia e MSC Sinfonia e, pi\u00f9 recentemente, MSC Musica nel 2006, MSC Orchestra nel 2007, MSC Poesia nel 2008, MSC Magnifica nel 2009 e MSC Divina nel 2012. \r\nNel 2017 si aggiunge alla flotta  MSC Meraviglia, tripudio di splendore, eleganza e divertimento.\r\nMSC Crociere aggiunge continuamente nuove navi alla sua flotta, sempre pi\u00f9 sostenibili e dal design sempre pi\u00f9 moderno e futuristico.\r\n\r\nNegli anni sono arrivate MSC Seaside (2017), MSC Seaview (2018), MSC Bellissima e MSC Grandiosa entrambe varate nel 2019 a cui \u00e8 seguite MSC Virtuosa nel 2020. Ma la famiglia MSC Crociere continua a crescere con MSC Seashore (2021), MSC Seascape e MSC World Europa (2022) e la sorprendente MSC Euribia (2023), prima nave con lo scafo decorato da un artista simbolo del rispetto dell'ambiente marino.\r\n\r\n  \r\nMSC: attivit\u00e0 a bordo e cabine\r\nA bordo la qualit\u00e0 \u00e8 evidente sotto tutti gli aspetti: dal servizio offerto da un equipaggio sapientemente selezionato, agli arredi realizzati con materiali pregiati e marmi di principale provenienza italiana.\r\nLa scelta sulle cabine \u00e8 vastissima: dalle cabine interne, per chi preferisce scoprire ogni parte della nave e dedicarsi alle infinite attivit\u00e0 di intrattenimento, all'esclusiva esperienza Yacht Club.\r\n\r\n\r\nEsperienza Aurea e cabine Msc Yacht Club\r\nChi vuole il top del servizio non pu\u00f2 non prenotare una cabina in esperienza Aurea: cabine ai ponti pi\u00f9 alti e in posizioni privilegiate, pacchetto Spa con drink di benvenuto, un massaggio a scelta, consulenza benessere personalizzata e accesso libero all'Area Termale sono solo alcuni dei privilegi previsti da questa tipologia di cabine. Hai l'imbarco prioritario, puoi scegliere il turno cena e\u2026 hai le bevande incluse! S\u00ec, proprio cos\u00ec. Prenotando una cabina Aurea non dovrai preoccuparti di acquistare in anticipo il pacchetto bevande, o fare la coda per acquistarlo a bordo.\r\nMsc Yacht Club: aree riservate, come il Top Sail Lounge, dalla vista spettacolare, al One Pool Deck, con piscina, vasca idromassaggio, solarium e bar. La categoria Yacht Club prevede un servizio impeccabile con maggiordomo a disposizione 24 ore su 24 e un ristorante dedicato per provare le specialit\u00e0 culinarie pi\u00f9 pregiate. \r\nSe poi fai parte dell'MSC Club, puoi accumulare punti sulla tua carta e spendere meno sulle prossime crociere.\r\n \r\n\r\nCrociere Msc: Itinerari\r\nChi vuole sentirsi davvero speciale sar\u00e0 estasiato all'idea di avere un'isola privata a propria disposizione. Dal 2020 gli ospiti MSC saranno i primi a sbarcare nella Riserva Marina Ocean Cay, sulla quale MSC Crociere ha la piena esclusivit\u00e0: 3.5 chilometri di spiaggia incontaminata tutti per te. Goditi il silenzio della natura in uno scenario da sogno: sarai l'unico a poter godere di questo privilegio! \r\nGli itinerari sono attentamente studiati per soddisfare ogni tipo di cliente, troverai sicuramente la meta che fa per te: scegli tra Mediterraneo, Isole Greche, Nord Europa, Fiordi Norvegesi, Caraibi, Bahamas, Dubai e gli Emirati Arabi e non solo. MSC Crociere ogni anno propone crociere Giro del Mondo, crociere transatlantiche ed esotiche."
+        ,
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": 4.1,
+          "reviewCount": 7458,
+          "bestRating": 5,
+          "worstRating": 1
+        }
+              }
+    ]
+  }
+  
+=====
+
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+              {
+          "@type": "Question",
+          "name": "Chi \u00e8 il proprietario di Msc Crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il fondatore di MSC Crociere \u00e8 Gianluigi Aponte, nato a Sorrento nel 1940 ed \u00e8 uno degli uomini pi\u00f9 ricchi al mondo. Attualmente il CEO della compagnia MSC \u00e8 Gianni Onorato. "
+          }
+        },              {
+          "@type": "Question",
+          "name": "Dove ti portano i viaggi MSC crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le navi MSC navigano nei principali mari e oceani del pianeta. Puoi scegliere il tuo viaggio in ogni periodo dell'anno ma le destinazioni saranno diverse a seconda della stagione.<br>\r\n\r\nNei mesi estivi le mete pi\u00f9 ambite sono il Nord Europa, i   fiordi norvegesi, il Mediterraneo e le crociere nelle\r\n isole greche. In Inverno le mete ideali sono Caraibi, Bahamas e Emirati Arabi.\r\n <br>\r\n \r\nMSC Crociere comunque propone crociere nel Mediterraneo Occidentale  tutto l'anno. \r\n<br>\r\n\r\nPer chi desidera crociere insolite pu\u00f2 scegliere le crociere in Sud Africa o il Giro del Mondo in nave con MSC Crociere."
+          }
+        },              {
+          "@type": "Question",
+          "name": "Cosa non portare su MSC Crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A bordo delle navi MSC Crociere sono vietate la armi, coltelli, fornelletti e tutti gli oggetti potenzialmente pericolosi."
+          }
+        },              {
+          "@type": "Question",
+          "name": "Qual \u00e8 la nave pi\u00f9 piccola della MSC Crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le navi pi\u00f9 piccole di MSC Crociere sono quelle di classe Lirica: MSC Armonia, MSC Sinfonia, MSC Lirica e MSC Opera. Nonostante le dimensioni ridotte sono navi dotate di ogni comfort, ideali per visitare le isole greche."
+          }
+        },              {
+          "@type": "Question",
+          "name": "Escursioni con MSC Crociere, cosa bisogna sapere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prenotare in anticipo le escursioni con MSC Crociere offre numerosi vantaggi. Innanzitutto prenotare le escursioni prima della partenza della nave permette un risparmio economico e garantisce la disponibilit\u00e0 della visita prescelta. Affidandosi a una guida esperta inoltre si \u00e8 sicuri di vivere senza stress la discesa a terra: scoprirai la tua destinazione nei dettagli per un'esperienza indimenticabile. Scopri tutte le escursioni MSC Crociere sul sito Ticketcrociere.\r\n"
+          }
+        },              {
+          "@type": "Question",
+          "name": "Come sono le crociere per single di MSC Crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Msc Crociere offre tra le sue proposte di viaggio la possibilit\u00e0 di prenotare crociere per single con numerose attrazioni ed attivit\u00e0, si tratta di crociere personalizzate volte ad accontentare le esigenze di coloro che oltre viaggiare vogliono conoscere nuove persone e magari chiss\u00e0 innamorarsi o divenire semplicemente amici. "
+          }
+        },              {
+          "@type": "Question",
+          "name": "Come funzionano la Spa e la Palestra a bordo delle navi MSC Crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A bordo delle navi MSC sono disponibili tutte le strutture e i servizi di MSC Aurea Spa e Fitness. Gli ospiti dovranno semplicemente prenotare in anticipo trattamenti SPA o visite alle aree termali tramite l'app \u201cMSC for Me\u201d o telefonicamente dalla propria cabina. In luoghi come l'Area Termale, il numero di ospiti sar\u00e0 ridotto per garantire che tutti possano rilassarsi in sicurezza e comfort."
+          }
+        },              {
+          "@type": "Question",
+          "name": "Da quante navi \u00e8 composta la flotta MSC Crociere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La flotta di MSC Crociere \u00e8 composta da 23 navi. Le ultime navi ad aggiungersi alla flotta sono state\r\n\r\nMSC Seascape (Novembre 2022),  MSC World Europa  (Dicembre 2022) e MSC Euribia Euribia (Giugno 2023) a cui seguir\u00e0 MSC World America (2025).\r\nLe navi sono divise in diverse classi, ognuna delle quali con differenti caratteristiche: CLASSE SEASIDE EVO, CLASSE MERAVIGLIA PLUS, CLASSE SEASIDE, CLASSE MERAVIGLIA, CLASSE FANTASIA, CLASSE MUSICA e CLASSE LIRICA."
+          }
+        },              {
+          "@type": "Question",
+          "name": "MSC Crociere, cosa \u00e8 compreso nel prezzo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ci\u00f2 che \u00e8 compreso nel prezzo di una crociera MSC dipende fondamentalmente dal tipo di tariffa e di esperienza che si \u00e8 scelta al momento della prenotazione. Esistono tariffe All Inclusive, che hanno un costo iniziale maggiore ma permettono di non avere altre spese una volta a bordo oppure tariffe base che prevedono un prezzo iniziale molto conveniente ma a cui poi bisogna aggiungere delle spese, ad esempio di bevande o escursioni, una volta in viaggio. La scelta della tariffa \u00e8 molto soggettiva e dipende dalle esigenze di ognuno, dalla flessibilit\u00e0 che si vuole avere in nave o dalla sicurezza di non avere imprevisti. \r\n"
+          }
+        },              {
+          "@type": "Question",
+          "name": "Cosa portare durante una crociera MSC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consigliamo di portare un abbigliamento casual per tutti i giorni, senza dimenticare un maglioncino se si \u00e8 sensibili al'aria condizionata. Da non dimen
+=====
+
+  {
+    "@context": "http://schema.org/",
+    "@type": "WebSite",
+    "url": "https://www.ticketcrociere.it/it/co/msc-crociere",
+    "name": "ticketcrociere",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.ticketcrociere.it/it/ricerca?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
+  }
+  
+=====
+
+  {
+    "@context": "http://schema.org",
+    "@type": "TravelAgency",
+    "image": "https://www.ticketcrociere.it/assets/images/logo-taoticket-bianco-PjK7fXC.webp",
+    "name": "ticketcrociere",
+    "logo": "https://www.ticketcrociere.it/assets/images/logo-taoticket-bianco-PjK7fXC.webp",
+    "description": "Agenzia di Viaggi Online. Ticketcrociere il portale di riferimento per le crociere. Acquista online e risparmia subito.",
+    "telephone": "+390105733006",
+    "priceRange": "€€€",
+    "openingHours": ["Mo-Fr 9:00-19:00", "Sa 9:00-13:00"],
+    "url": "https://www.ticketcrociere.it/it/co/msc-crociere",
+    "sameAs": [
+      "https://www.facebook.com/Ticketcrociere",
+      "https://twitter.com/Ticketcrociere/",
+      "https://www.youtube.com/ticketcrociere",
+      "https://pinterest.com/ticketcrociere/",
+      "https://www.linkedin.com/company/ticketcrociere/",
+      "https://www.instagram.com/ticketcrociere/"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Service",
+      "telephone": "+390105733006",
+      "email": "booking@taoticket.com",
+      "areaServed": "Worldwide",
+      "availableLanguage": ["Italian", "Chinese", "French", "English", "Spanish", "German", "Russian", "Japanese"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IT",
+      "addressLocality": "Genova",
+      "addressRegion": "Liguria",
+      "postalCode": "16121",
+      "streetAddress": "Via Brigata Liguria, 3/21"
+    }
+  }
+  
+=====
+
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Scopri di pi\u00f9 MSC crociere",
+    "description": "Non sai cosa aspettarti da una crociera MSC crociere? Guarda il video dedicato e immaginati gi\u00e0 a vivere la tua prossima avventura da sogno!",
+    "thumbnailUrl": "https://img.youtube.com/vi/tAJX84v42Lw/maxresdefault.jpg",
+    "embedUrl": "https://www.youtube.com/embed/tAJX84v42Lw",
+    "uploadDate": "2026-01-01T08:00:00+01:00"
+  }
+  
