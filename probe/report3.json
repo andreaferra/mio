@@ -1,4 +1,26 @@
 {
+ "crociere_prodotto2": {
+  "status": 200,
+  "len": 1255712,
+  "api": [
+   "https://media.crociere.com/images/thematique/early-booking.webp?format=webp&amp;quality=75&amp;width=320"
+  ],
+  "api_rel": [
+   "/early-booking",
+   "/images/thematique/early-booking.webp\\"
+  ],
+  "keywords": {
+   "cabina interna": 4,
+   "balcone": 25,
+   "vista mare": 10,
+   "bevande": 36,
+   "drink": 11,
+   "bambin": 45,
+   "tasse portuali": 3,
+   "quote di servizio": 0,
+   "adulti": 17
+  }
+ },
  "crociere_prodotto": {
   "status": 200,
   "len": 1310932,
@@ -26,7 +48,7 @@
  },
  "costa_home": {
   "status": 200,
-  "len": 325816,
+  "len": 325815,
   "api": [
    "https://amp.akamaized.net/hosted/1.1/player.esi?apikey=costacrociere&version=9.0.23",
    "https://www.costacrociere.it/booking/opzione.html"
