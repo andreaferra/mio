@@ -12,3 +12,5 @@ https://www.fersinaviaggi.it/ 200 76783 ldjson=0 prezzi=0
 https://www.fersinaviaggi.it/crociere 200 288 ldjson=0 prezzi=0
 https://www.fersinaviaggi.it/ 200 76783 ldjson=0 prezzi=0
 https://www.fersinaviaggi.it/crociere 200 288 ldjson=0 prezzi=0
+https://www.fersinaviaggi.it/ 200 76789 ldjson=0 prezzi=0
+https://www.fersinaviaggi.it/crociere 200 288 ldjson=0 prezzi=0
