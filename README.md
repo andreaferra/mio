@@ -1,6 +1,6 @@
 # Prezzi crociere MSC e Costa nel Mediterraneo
 
-Aggiornato il **21/12/2026** · 266 partenze monitorate · 10 giorni di storico · fonte: crociere.com
+Aggiornato il **22/12/2026** · 266 partenze monitorate · 11 giorni di storico · fonte: crociere.com
 
 Prezzi minimi a persona come mostrati dal sito: verifica sempre il prezzo finale prima di prenotare.
 
@@ -90,18 +90,13 @@ Ogni giro (stesso itinerario e porto) con la sua data più economica e quante da
 | Orien. | MSC | Genova | 14 | Genova, Civitavecchia - Roma, Katakolon, Heraklion, Rodi, Limassol, Port Said, Alessandria, La Valletta - Malta -, Genova | [849 € il 16/01/28](https://www.crociere.com/f-13154893-msc-msc-armonia-isole-greche) | 1 |
 | Occid. | Costa | Napoli | 13 | Napoli, Palermo, La Goletta - Tunisi, Tangeri, Malaga, Alicante, Valencia, Barcellona, Marsiglia, Savona, Napoli | [809 € il 11/01/27](https://www.crociere.com/f-12241014-costa-crociere-costa-pacifica-mediterraneo) | 1 |
 
-## Ribassi rispetto al 20/12
+## Ribassi rispetto al 21/12
 
-| Partenza | Compagnia | Nave | Prima | Ora |
-|---|---|---|---|---|
-| 25/12/2026 | MSC | [MSC Magnifica](https://www.crociere.com/f-10843779-msc-msc-magnifica-mediterraneo) | 1.169 € | **969 €** |
-| 04/01/2027 | Costa | [Costa Toscana](https://www.crociere.com/f-9341552-costa-crociere-costa-toscana-mediterraneo) | 289 € | **249 €** |
-| 21/03/2027 | Costa | [Costa Favolosa](https://www.crociere.com/f-11687926-costa-crociere-costa-favolosa-mediterraneo) | 779 € | **749 €** |
-| 24/02/2027 | MSC | [MSC Euribia](https://www.crociere.com/f-10083892-msc-msc-euribia-mediterraneo) | 569 € | **559 €** |
+Nessun ribasso.
 
 ## Quando conviene prenotare
 
-Storico in costruzione: **10 giorni** di dati finora. Questa sezione diventa affidabile dopo qualche mese di rilevazioni giornaliere: mostrerà come cambia il prezzo di una stessa partenza man mano che si avvicina.
+Storico in costruzione: **11 giorni** di dati finora. Questa sezione diventa affidabile dopo qualche mese di rilevazioni giornaliere: mostrerà come cambia il prezzo di una stessa partenza man mano che si avvicina.
 
 ---
 Dati grezzi: [`data/prezzi.csv`](data/prezzi.csv). Raccolta automatica ogni mattina.
