@@ -1,6 +1,6 @@
 # Prezzi crociere MSC e Costa nel Mediterraneo
 
-Aggiornato il **28/12/2026** · 262 partenze monitorate · 17 giorni di storico · fonte: crociere.com
+Aggiornato il **29/12/2026** · 262 partenze monitorate · 18 giorni di storico · fonte: crociere.com
 
 Prezzi minimi a persona come mostrati dal sito: verifica sempre il prezzo finale prima di prenotare.
 
@@ -89,14 +89,9 @@ Ogni giro (stesso itinerario e porto) con la sua data più economica e quante da
 | Occid. | Costa | Savona | 8 | Savona, Marsiglia, Barcellona, Palma di Maiorca, Palermo, Civitavecchia - Roma, Savona | [449 € il 09/01/27](https://www.crociere.com/f-3924434-costa-crociere-costa-toscana-mediterraneo) | 1 |
 | Orien. | MSC | Civitavecchia - Roma | 14 | Civitavecchia - Roma, Katakolon, Heraklion, Rodi, Limassol, Port Said, Alessandria, La Valletta, Genova, Civitavecchia - Roma | [849 € il 04/01/28](https://www.crociere.com/f-13154899-msc-msc-armonia-isole-greche) | 1 |
 
-## Ribassi rispetto al 27/12
+## Ribassi rispetto al 28/12
 
-| Partenza | Compagnia | Nave | Prima | Ora |
-|---|---|---|---|---|
-| 10/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-12241238-costa-crociere-costa-pacifica-mediterraneo) | 759 € | **629 €** |
-| 22/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-12241231-costa-crociere-costa-pacifica-mediterraneo) | 709 € | **599 €** |
-| 14/04/2027 | MSC | [MSC Sinfonia](https://www.crociere.com/f-11932357-msc-msc-sinfonia-mediterraneo) | 1.049 € | **1.029 €** |
-| 17/01/2028 | MSC | [MSC Lirica](https://www.crociere.com/f-11870813-msc-msc-lirica-mediterraneo) | 599 € | **579 €** |
+Nessun ribasso.
 
 ## Quando conviene prenotare
 
@@ -104,12 +99,12 @@ Variazione media del prezzo rispetto alla prima rilevazione della stessa partenz
 
 | Mancano | MSC | Costa |
 |---|---|---|
-| oltre 6 mesi | +5.5% (1172) | +1.1% (1675) |
-| 4-6 mesi | -1.6% (416) | +3.2% (340) |
-| 3-4 mesi | -4.7% (120) | +3.0% (243) |
-| 2-3 mesi | +10.3% (50) | +0.8% (144) |
-| 1-2 mesi | +2.2% (135) | +2.0% (286) |
-| ultimo mese | +5.3% (147) | +2.2% (304) |
+| oltre 6 mesi | +5.6% (1235) | +1.3% (1760) |
+| 4-6 mesi | -1.6% (435) | +3.3% (355) |
+| 3-4 mesi | -4.7% (132) | +3.1% (258) |
+| 2-3 mesi | +10.2% (53) | +0.8% (148) |
+| 1-2 mesi | +2.3% (142) | +1.9% (302) |
+| ultimo mese | +5.2% (153) | +2.2% (321) |
 
 Tra parentesi il numero di rilevazioni usate.
 
