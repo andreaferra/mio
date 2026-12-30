@@ -1,6 +1,6 @@
 # Prezzi crociere MSC e Costa nel Mediterraneo
 
-Aggiornato il **29/12/2026** · 262 partenze monitorate · 18 giorni di storico · fonte: crociere.com
+Aggiornato il **30/12/2026** · 263 partenze monitorate · 19 giorni di storico · fonte: crociere.com
 
 Prezzi minimi a persona come mostrati dal sito: verifica sempre il prezzo finale prima di prenotare.
 
@@ -13,13 +13,13 @@ Prezzo "a partire da" a persona (cabina più economica) come indicato dal sito.
 | Partenza | Compagnia | Nave | Da | Giorni | Prezzo | €/notte |
 |---|---|---|---|---|---|---|
 | 10/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-12241238-costa-crociere-costa-pacifica-mediterraneo) | Savona | 13 | 629 € | 52 € |
+| 25/01/2027 | MSC | [MSC Euribia](https://www.crociere.com/f-10083913-msc-msc-euribia-mediterraneo) | Genova | 8 | 379 € | 54 € |
 | 25/02/2027 | MSC | [MSC Sinfonia](https://www.crociere.com/f-11606547-msc-msc-sinfonia-mediterraneo) | Civitavecchia - Roma | 8 | 379 € | 54 € |
 | 22/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-12241231-costa-crociere-costa-pacifica-mediterraneo) | Savona | 12 | 599 € | 54 € |
 | 09/02/2027 | MSC | [MSC Sinfonia](https://www.crociere.com/f-11606575-msc-msc-sinfonia-mediterraneo) | Genova | 8 | 389 € | 56 € |
 | 12/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-12241196-costa-crociere-costa-pacifica-mediterraneo) | Palermo | 13 | 699 € | 58 € |
-| 20/01/2027 | MSC | [MSC Euribia](https://www.crociere.com/f-10083892-msc-msc-euribia-mediterraneo) | Palermo | 8 | 409 € | 58 € |
+| 26/01/2027 | MSC | [MSC Euribia](https://www.crociere.com/f-10083885-msc-msc-euribia-mediterraneo) | Napoli | 8 | 409 € | 58 € |
 | 10/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-13220362-costa-crociere-costa-pacifica-mediterraneo) | Savona | 12 | 699 € | 64 € |
-| 07/01/2027 | Costa | [Costa Toscana](https://www.crociere.com/f-4305352-costa-crociere-costa-toscana-mediterraneo) | Palermo | 8 | 449 € | 64 € |
 
 ### Mediterraneo orientale
 
@@ -30,7 +30,7 @@ Prezzo "a partire da" a persona (cabina più economica) come indicato dal sito.
 | 16/01/2028 | MSC | [MSC Armonia](https://www.crociere.com/f-13154893-msc-msc-armonia-isole-greche) | Genova | 14 | 849 € | 65 € |
 | 11/01/2027 | MSC | [MSC Lirica](https://www.crociere.com/f-13099581-msc-msc-lirica-mediterraneo) | Pireo - Atene | 8 | 489 € | 70 € |
 | 13/01/2027 | MSC | [MSC Lirica](https://www.crociere.com/f-13099587-msc-msc-lirica-mediterraneo) | Istanbul | 8 | 489 € | 70 € |
-| 02/01/2027 | MSC | [MSC Orchestra](https://www.crociere.com/f-13099647-msc-msc-orchestra-adriatico) | Bari | 8 | 519 € | 74 € |
+| 22/01/2028 | MSC | [MSC Orchestra](https://www.crociere.com/f-13099647-msc-msc-orchestra-adriatico) | Bari | 8 | 519 € | 74 € |
 | 24/01/2028 | MSC | [MSC Orchestra](https://www.crociere.com/f-13099665-msc-msc-orchestra-mediterraneo) | Pireo - Atene | 8 | 589 € | 84 € |
 | 15/12/2027 | MSC | [MSC Orchestra](https://www.crociere.com/f-13099641-msc-msc-orchestra-mediterraneo) | Istanbul | 8 | 629 € | 90 € |
 
@@ -40,11 +40,11 @@ Prezzo minimo **per notte** per mese di partenza. In grassetto la compagnia più
 
 | Mese | MSC ovest | Costa ovest | MSC est | Costa est |
 |---|---|---|---|---|
-| gen 2027 | 58 € | **52 €** | 43 € | — |
-| feb 2027 | **54 €** | 80 € | — | — |
+| gen 2027 | 54 € | **52 €** | 43 € | — |
+| feb 2027 | **54 €** | 65 € | — | — |
 | mar 2027 | 76 € | **68 €** | — | — |
 | apr 2027 | **79 €** | 104 € | 104 € | **100 €** |
-| mag 2027 | **72 €** | 102 € | 103 € | **101 €** |
+| mag 2027 | **73 €** | 102 € | 104 € | **101 €** |
 | giu 2027 | **110 €** | 131 € | **123 €** | 154 € |
 | lug 2027 | — | 161 € | **131 €** | 161 € |
 | ago 2027 | **143 €** | 190 € | — | 231 € |
@@ -67,7 +67,7 @@ xychart-beta
   title "Prezzo minimo per notte per mese di partenza (€)"
   x-axis ["gen 27", "feb 27", "mar 27", "apr 27", "mag 27", "giu 27", "lug 27", "ago 27", "set 27", "ott 27", "nov 27", "dic 27", "gen 28", "mar 28", "apr 28", "mag 28", "giu 28", "lug 28", "set 28", "ott 28", "nov 28"]
   y-axis "€ a notte"
-  bar [43, 54, 68, 79, 72, 110, 131, 143, 130, 80, 80, 73, 65, 91, 103, 103, 118, 132, 130, 92, 85]
+  bar [43, 54, 68, 79, 73, 110, 131, 143, 130, 80, 80, 73, 65, 91, 103, 103, 118, 132, 130, 92, 85]
 ```
 
 ## Giri più convenienti
@@ -78,20 +78,27 @@ Ogni giro (stesso itinerario e porto) con la sua data più economica e quante da
 |---|---|---|---|---|---|---|
 | Orien. | MSC | Bari | 8 | Bari, Pireo - Atene, Kusadasi, Istanbul, Corfu, Bari | [299 € il 30/01/27](https://www.crociere.com/f-13099569-msc-msc-lirica-adriatico) | 2 |
 | Occid. | Costa | Savona | 13 | Savona, Napoli, Palermo, La Goletta - Tunisi, Tangeri, Malaga, Alicante, Valencia, Barcellona, Marsiglia, Savona | [629 € il 10/01/27](https://www.crociere.com/f-12241238-costa-crociere-costa-pacifica-mediterraneo) | 1 |
+| Occid. | MSC | Genova | 8 | Genova, Napoli, Palermo, La Goletta - Tunisi, Barcellona, Marsiglia, Genova | [379 € il 25/01/27](https://www.crociere.com/f-10083913-msc-msc-euribia-mediterraneo) | 2 |
 | Occid. | MSC | Civitavecchia - Roma | 8 | Civitavecchia - Roma, Valencia, Barcellona, Marsiglia, Genova, Livorno, Civitavecchia - Roma | [379 € il 25/02/27](https://www.crociere.com/f-11606547-msc-msc-sinfonia-mediterraneo) | 2 |
 | Occid. | Costa | Savona | 12 | Savona, Napoli, Palermo, La Goletta - Tunisi, Tangeri, Malaga, Valencia, Barcellona, Marsiglia, Savona | [599 € il 22/01/27](https://www.crociere.com/f-12241231-costa-crociere-costa-pacifica-mediterraneo) | 1 |
 | Occid. | MSC | Genova | 8 | Genova, Livorno, Civitavecchia - Roma, Valencia, Barcellona, Marsiglia, Genova | [389 € il 09/02/27](https://www.crociere.com/f-11606575-msc-msc-sinfonia-mediterraneo) | 2 |
 | Occid. | Costa | Palermo | 13 | Palermo, La Goletta - Tunisi, Tangeri, Malaga, Alicante, Valencia, Barcellona, Marsiglia, Savona, Napoli, Palermo | [699 € il 12/01/27](https://www.crociere.com/f-12241196-costa-crociere-costa-pacifica-mediterraneo) | 1 |
-| Occid. | MSC | Palermo | 8 | Palermo, La Goletta - Tunisi, Barcellona, Marsiglia, Genova, Napoli, Palermo | [409 € il 20/01/27](https://www.crociere.com/f-10083892-msc-msc-euribia-mediterraneo) | 2 |
+| Occid. | MSC | Napoli | 8 | Napoli, Palermo, La Goletta - Tunisi, Barcellona, Marsiglia, Genova, Napoli | [409 € il 26/01/27](https://www.crociere.com/f-10083885-msc-msc-euribia-mediterraneo) | 2 |
 | Occid. | Costa | Savona | 12 | Savona, Napoli, Palermo, La Goletta - Tunisi, Tangeri, Malaga, Alicante, Valencia, Barcellona, Marsiglia | [699 € il 10/01/27](https://www.crociere.com/f-13220362-costa-crociere-costa-pacifica-mediterraneo) | 1 |
 | Occid. | Costa | Palermo | 8 | Palermo, Civitavecchia - Roma, Savona, Marsiglia, Barcellona, Palma di Maiorca, Palermo | [449 € il 07/01/27](https://www.crociere.com/f-4305352-costa-crociere-costa-toscana-mediterraneo) | 1 |
 | Occid. | Costa | Civitavecchia - Roma | 8 | Civitavecchia - Roma, Savona, Marsiglia, Barcellona, Palma di Maiorca, Palermo, Civitavecchia - Roma | [449 € il 08/01/27](https://www.crociere.com/f-3924368-costa-crociere-costa-toscana-mediterraneo) | 1 |
 | Occid. | Costa | Savona | 8 | Savona, Marsiglia, Barcellona, Palma di Maiorca, Palermo, Civitavecchia - Roma, Savona | [449 € il 09/01/27](https://www.crociere.com/f-3924434-costa-crociere-costa-toscana-mediterraneo) | 1 |
-| Orien. | MSC | Civitavecchia - Roma | 14 | Civitavecchia - Roma, Katakolon, Heraklion, Rodi, Limassol, Port Said, Alessandria, La Valletta, Genova, Civitavecchia - Roma | [849 € il 04/01/28](https://www.crociere.com/f-13154899-msc-msc-armonia-isole-greche) | 1 |
 
-## Ribassi rispetto al 28/12
+## Ribassi rispetto al 29/12
 
-Nessun ribasso.
+| Partenza | Compagnia | Nave | Prima | Ora |
+|---|---|---|---|---|
+| 02/02/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-13172983-costa-crociere-costa-pacifica-mediterraneo) | 799 € | **649 €** |
+| 25/01/2027 | MSC | [MSC Euribia](https://www.crociere.com/f-10083913-msc-msc-euribia-mediterraneo) | 499 € | **379 €** |
+| 26/01/2027 | MSC | [MSC Euribia](https://www.crociere.com/f-10083885-msc-msc-euribia-mediterraneo) | 509 € | **409 €** |
+| 03/01/2027 | Costa | [Costa Pacifica](https://www.crociere.com/f-12241210-costa-crociere-costa-pacifica-mediterraneo) | 759 € | **719 €** |
+| 10/01/2027 | MSC | [MSC World Asia](https://www.crociere.com/f-9774977-msc-msc-world-asia-mediterraneo) | 739 € | **709 €** |
+| 23/01/2028 | MSC | [MSC Lirica](https://www.crociere.com/f-11870785-msc-msc-lirica-mediterraneo) | 599 € | **579 €** |
 
 ## Quando conviene prenotare
 
@@ -99,12 +106,12 @@ Variazione media del prezzo rispetto alla prima rilevazione della stessa partenz
 
 | Mancano | MSC | Costa |
 |---|---|---|
-| oltre 6 mesi | +5.6% (1235) | +1.3% (1760) |
-| 4-6 mesi | -1.6% (435) | +3.3% (355) |
-| 3-4 mesi | -4.7% (132) | +3.1% (258) |
-| 2-3 mesi | +10.2% (53) | +0.8% (148) |
-| 1-2 mesi | +2.3% (142) | +1.9% (302) |
-| ultimo mese | +5.2% (153) | +2.2% (321) |
+| oltre 6 mesi | +5.7% (1300) | +1.5% (1845) |
+| 4-6 mesi | -1.6% (454) | +3.4% (370) |
+| 3-4 mesi | -4.7% (143) | +3.2% (272) |
+| 2-3 mesi | +10.1% (56) | +0.7% (153) |
+| 1-2 mesi | +2.3% (149) | +1.8% (318) |
+| ultimo mese | +5.1% (158) | +2.1% (339) |
 
 Tra parentesi il numero di rilevazioni usate.
 
